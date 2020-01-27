@@ -1,0 +1,4 @@
+| Qualitätsziel              | Priorität | Mögliche Umsetzung            
+| -------------------------- | --------- | ----------------- |
+| Wartbarkeit                | Hoch      | Damit das SeaWatch IT Team die Anwendung warten kann, soll die Anwendung in Python oder Node.js entwickelt werden. Ebenso soll die Anwendung in einzelne Module oder Apps gekapselt werden. |
+| Sicherheit der Nutzerdaten | Hoch      | Die sensiblen Daten der Nutzer, wie z.B. Passkopien und Adressdaten benötigen besonderen Schutz. Dafür soll das Gesamtsystem in zwei Anwendungen unterteilt werden, in eine Crewing Anwendung und eine Anwendung für Regulatorische Themen. Die Crewing Anwendung ist dabei öffentlich zugänglich, während die andere Anwendung durch einen VPN geschützt werden soll. Datenbanken beider Systeme sollen verschlüsselt sein. |
