@@ -20,6 +20,6 @@
 10. Qualitätsanforderungen
     1. Qualitätsbaum
     2. Qualitätsszenarien
-11. Risiken und technische Schulden
+11. [Risiken und technische Schulden](https://github.com/innoq/seawatch_planner/wiki/Risiken-und-technische-Schulden)
 12. Glossar
 
