@@ -1,1 +1,2 @@
-Welcome to the seawatch_planner wiki!
+# Einführung und Ziele
+[Aufgabenstellung](https://github.com/innoq/seawatch_planner/wiki/Aufgabenstellung)
